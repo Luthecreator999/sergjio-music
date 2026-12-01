@@ -76,6 +76,66 @@ export const PHOTOS = {
     },
     position: "42% center",
   },
+  sessionCornetSmile: {
+    src: "/images/sergjio-vinyl-session-cornet-smile.jpg",
+    press: "/press/sergjio-vinyl-session-cornet-smile.jpg",
+    title: { de: "Vinyl-Session: Kornett in der Hand", en: "Vinyl session: cornet in hand" },
+    alt: {
+      de: "Sergjio lacht hinter dem DJ-Pult und hält sein Kornett in den Händen",
+      en: "Sergjio laughing behind the decks, holding his cornet",
+    },
+    position: "64% center",
+  },
+  sessionPinkRecord: {
+    src: "/images/sergjio-vinyl-session-pink-record.jpg",
+    press: "/press/sergjio-vinyl-session-pink-record.jpg",
+    title: { de: "Vinyl-Session: pinke Platte", en: "Vinyl session: pink record" },
+    alt: {
+      de: "Sergjio legt eine pinke Schallplatte auf, ein Gast schaut ihm zu",
+      en: "Sergjio putting on a pink vinyl record while a guest watches",
+    },
+    position: "32% center",
+  },
+  sessionSingingAlong: {
+    src: "/images/sergjio-vinyl-session-singing-along.jpg",
+    press: "/press/sergjio-vinyl-session-singing-along.jpg",
+    title: { de: "Vinyl-Session: voll im Groove", en: "Vinyl session: in the groove" },
+    alt: {
+      de: "Sergjio singt mit einer Plattenhülle in der Hand mit, vor dem Pult stehen Gäste",
+      en: "Sergjio singing along with a record sleeve in his hand, guests in front of the decks",
+    },
+    position: "50% center",
+  },
+  sessionWithGuest: {
+    src: "/images/sergjio-vinyl-session-with-guest.jpg",
+    press: "/press/sergjio-vinyl-session-with-guest.jpg",
+    title: { de: "Vinyl-Session: Plattenwahl mit Gast", en: "Vinyl session: picking records with a guest" },
+    alt: {
+      de: "Sergjio zeigt einem Gast eine Platte, beide stehen hinter dem Plattenspieler",
+      en: "Sergjio showing a record to a guest, both standing behind the turntable",
+    },
+    position: "57% center",
+  },
+  sessionGuestsAtDecks: {
+    src: "/images/sergjio-vinyl-session-guests-at-decks.jpg",
+    press: "/press/sergjio-vinyl-session-guests-at-decks.jpg",
+    title: { de: "Vinyl-Session: Gäste am Pult", en: "Vinyl session: guests at the decks" },
+    alt: {
+      de: "Sergjio am Plattenspieler, rundherum stehen Gäste mit Getränken",
+      en: "Sergjio at the turntable, surrounded by guests with drinks",
+    },
+    position: "50% center",
+  },
+  sessionCornetSide: {
+    src: "/images/sergjio-vinyl-session-cornet-side.jpg",
+    press: "/press/sergjio-vinyl-session-cornet-side.jpg",
+    title: { de: "Vinyl-Session: Kornett von der Seite", en: "Vinyl session: cornet from the side" },
+    alt: {
+      de: "Sergjio spielt mit Kopfhörern Kornett am DJ-Pult, von der Seite gesehen",
+      en: "Sergjio with headphones playing the cornet at the decks, seen from the side",
+    },
+    position: "50% center",
+  },
 
   // Vinyl set with live instruments (2026) — full resolution available.
   vinylRecord: {

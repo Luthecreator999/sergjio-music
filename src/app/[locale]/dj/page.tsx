@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return isLocale(locale) ? pageMetadata(locale, "dj") : {};
 }
 
-// Eighteen photos fill both the two-column phone grid and the three-column desktop grid
+// Twenty-four photos fill both the two-column phone grid and the three-column desktop grid
 // (keep the count a multiple of six).
 const GALLERY: Photo[] = [
   PHOTOS.sessionCrowdMixing,
@@ -23,6 +23,12 @@ const GALLERY: Photo[] = [
   PHOTOS.sessionCornetCrowd,
   PHOTOS.sessionSaz,
   PHOTOS.sessionCrowdLaughing,
+  PHOTOS.sessionCornetSmile,
+  PHOTOS.sessionPinkRecord,
+  PHOTOS.sessionGuestsAtDecks,
+  PHOTOS.sessionSingingAlong,
+  PHOTOS.sessionWithGuest,
+  PHOTOS.sessionCornetSide,
   PHOTOS.cornetDjSetSide,
   PHOTOS.vinylRecord,
   PHOTOS.vinylTurntable,

@@ -25,6 +25,58 @@ export type Photo = {
 };
 
 export const PHOTOS = {
+  // Vinyl session with audience, 21 Nov 2026; landscape 16:9, full resolution available.
+  sessionSaz: {
+    src: "/images/sergjio-vinyl-session-saz.jpg",
+    press: "/press/sergjio-vinyl-session-saz.jpg",
+    title: { de: "Vinyl-Session: Saz live", en: "Vinyl session: saz live" },
+    alt: {
+      de: "Sergjio spielt mit Kopfhörern die elektrische Saz hinter zwei Plattenspielern und dem Mixer",
+      en: "Sergjio with headphones playing the electric saz behind two turntables and the mixer",
+    },
+    position: "34% center",
+  },
+  sessionCornetCrowd: {
+    src: "/images/sergjio-vinyl-session-cornet-crowd.jpg",
+    press: "/press/sergjio-vinyl-session-cornet-crowd.jpg",
+    title: { de: "Vinyl-Session: Kornett vor Publikum", en: "Vinyl session: cornet for the crowd" },
+    alt: {
+      de: "Sergjio spielt Kornett am DJ-Pult, im Vordergrund tanzt ein Gast",
+      en: "Sergjio playing the cornet at the decks, a guest dancing in the foreground",
+    },
+    position: "55% center",
+  },
+  sessionRecord: {
+    src: "/images/sergjio-vinyl-session-record-in-hand.jpg",
+    press: "/press/sergjio-vinyl-session-record-in-hand.jpg",
+    title: { de: "Vinyl-Session: nächste Platte", en: "Vinyl session: next record" },
+    alt: {
+      de: "Sergjio hält eine Schallplatte hoch und hat die andere Hand am Plattenspieler, vorne das Publikum",
+      en: "Sergjio holding up a vinyl record with his other hand on the turntable, the audience in front",
+    },
+    position: "15% center",
+  },
+  sessionCrowdLaughing: {
+    src: "/images/sergjio-vinyl-session-crowd-laughing.jpg",
+    press: "/press/sergjio-vinyl-session-crowd-laughing.jpg",
+    title: { de: "Vinyl-Session: mit den Gästen", en: "Vinyl session: with the guests" },
+    alt: {
+      de: "Sergjio am DJ-Pult, davor lachende und tanzende Gäste",
+      en: "Sergjio at the decks with laughing and dancing guests in front",
+    },
+    position: "0% center",
+  },
+  sessionCrowdMixing: {
+    src: "/images/sergjio-vinyl-session-crowd-mixing.jpg",
+    press: "/press/sergjio-vinyl-session-crowd-mixing.jpg",
+    title: { de: "Vinyl-Session: am Mixer", en: "Vinyl session: at the mixer" },
+    alt: {
+      de: "Sergjio mit Kopfhörern am Mixer, vor ihm tanzen Gäste mit Getränken",
+      en: "Sergjio with headphones at the mixer, guests with drinks dancing in front of him",
+    },
+    position: "42% center",
+  },
+
   // Vinyl set with live instruments (2026) — full resolution available.
   vinylRecord: {
     src: "/images/sergjio-vinyl-dj-set-record-in-hand.jpg",

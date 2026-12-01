@@ -42,7 +42,7 @@ const META: Record<Locale, Record<PageKey, { title: string; description: string 
     dj: {
       title: "DJ Sergjio — House, Jungle & Club-Sets",
       description:
-        "Energiegeladene DJ-Sets von Sergjio: House, Jungle, Cumbia und Club-Edits — mit Live-Instrumenten. Verfügbar für Clubs und Festivals weltweit.",
+        "Energiegeladene DJ-Sets von Sergjio mit Live-Instrumenten: Jazz House, House, Disco, Downtempo, Techno, Jungle, Cumbia und Club-Edits. Verfügbar für Clubs und Festivals weltweit.",
     },
     releases: {
       title: "Releases — Sergjio Musik & Mixes",
@@ -89,7 +89,7 @@ const META: Record<Locale, Record<PageKey, { title: string; description: string 
     dj: {
       title: "DJ Sergjio — House, Jungle & Club Sets",
       description:
-        "High-energy DJ sets from Sergjio: House, Jungle, Cumbia and club edits — with live instruments. Available for clubs and festivals worldwide.",
+        "High-energy DJ sets from Sergjio with live instruments: jazz house, house, disco, downtempo, techno, jungle, cumbia and club edits. Available for clubs and festivals worldwide.",
     },
     releases: {
       title: "Releases — Sergjio Music & Mixes",

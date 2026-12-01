@@ -133,41 +133,38 @@ type Dict = {
 };
 
 /**
- * EPK bio from Sergjio's own text (docs/epk-sergjio-text-de-en.pdf), split into
- * its paragraphs so the Live-EPK and the DJ-EPK can each show the ones that
- * fit. German follows the supplied text apart from spelling; the English
- * wording is lightly copy-edited.
+ * EPK bio from Sergjio's new text of 23 Nov 2026 (docs/epk-sergjio-bio-2026-11-23.pdf),
+ * split into paragraphs. `short` is the short bio (EPK intro), the rest is the
+ * long bio. Sentences with open [placeholders] in the PDF are left out until
+ * Sergjio fills them in (years in the Swiss Army Brass Band, set length,
+ * venues, Instagram numbers).
  */
 const BIO = {
   de: {
+    short:
+      "Sergjio legt Jazz House, House und Disco auf Vinyl auf und spielt live mit Kornett und Saz darüber. Der Schweizer mit kolumbianischen Wurzeln war Sopran-Kornettist in der Swiss Army Brass Band und spielt heute in der Zürcher Cumbia-Band «Los Malditos Basureros». Seine Sets sind Club-Groove und Live-Konzert in einem.",
+    intro:
+      "Sergjio legt Jazz House, House und Disco auf Vinyl auf und spielt live darüber: auf dem Sopran-Kornett und der elektrischen Saz (Bağlama). So wird jedes Set zum Live-Konzert, das trotzdem für den Dancefloor gemacht ist.",
     origin:
-      "Sergjio ist ein vielseitiger Musiker, mikrotonaler Multiinstrumentalist und DJ aus der Schweiz mit kolumbianischen Wurzeln. Seine musikalische Reise begann bereits im frühen Kindesalter auf dem Cornet und führte ihn bis in die Eliteformation der Swiss Army Brass Band, wo er als Soprano Cornetist auf höchstem Niveau performte.",
-    band: "Heute ist Sergjio ein fester Bestandteil der Zürcher Cumbia Band «Los Malditos Basureros», wo er zu der Energie tropischer Live-Musik mit seinen Instrumenten und seinem Vibe beiträgt.",
-    electronic:
-      "Seine musikalische Heimat hat er schon früh in der elektronischen Musik gefunden. Sei es Downtempo, groovige, soulful House Music, mystischer orientalischer House oder auch treibender Techno und vieles mehr. Sein Herz schlägt in allen BPM-Raten.",
-    fusion:
-      "Unter seinem Alias Sergjio ist sein Markenzeichen die einzigartige Fusion aus DJ-Sets und Live-Instrumenten. Er integriert sein virtuos gespieltes Cornet nahtlos in seine Sets und erschafft so eine unverwechselbare Klangwelt zwischen Club-Energie und musikalischer Tiefe. Gleichzeitig bindet er die Saz (Bağlama), ein mikrotonales Saiteninstrument, in seine Performances ein und erweitert seinen Sound um orientalische Klangfarben sowie improvisatorische Elemente.",
-    style:
-      "Sein Stil wird zusätzlich durch Einflüsse verschiedenster Genres und Kulturen geprägt, wodurch ein moderner, grenzenloser Sound entsteht, der Club- und Live-Musik auf ein neues Level hebt.",
-    vinyl:
-      "Nebst digitalem DJing liebt er es, mit Vinyl-Schallplatten aufzulegen und mit Instrumenten zu fusionieren.",
-    closing:
-      "Sergjio steht für authentische Live-Performance, musikalische Vielfalt und die Verschmelzung von elektronischer Clubkultur mit echter Instrumentalkunst – ein Künstler, der Tanzmusik neu definiert.",
+      "Seine musikalische Laufbahn begann schon als Kind am Kornett. Sie führte ihn bis in die Swiss Army Brass Band, die Eliteformation der Schweizer Armee, wo er als Sopran-Kornettist spielte.",
+    band: "Heute ist er festes Mitglied der Zürcher Cumbia-Band «Los Malditos Basureros» und bringt dort Bläser-Power in tropische Live-Musik.",
+    club:
+      "Im Club verbindet er beide Welten. Auf zwei Technics-Plattenspielern laufen die Grooves, darüber improvisiert er warme Kornett-Linien. Die Saz, ein mikrotonales Saiteninstrument, bringt orientalische Klangfarben in den House-Groove.",
+    sets:
+      "Sergjio spielt reine DJ-Sets oder DJ-Sets mit Live-Instrumenten. Je nach Abend reicht sein Spektrum von Downtempo über Jungle und Cumbia bis Techno. Neben Vinyl legt er auch digital auf, wenn die Location es verlangt. Seine Home-Sessions auf Instagram (@s.e.r.g.j.i.o) zeigen, wie das klingt.",
   },
   en: {
+    short:
+      "Sergjio plays jazz house, house and disco on vinyl and plays live over it on cornet and saz. A Swiss musician with Colombian roots, he was a soprano cornet player in the Swiss Army Brass Band and now plays in the Zurich cumbia band «Los Malditos Basureros». His sets are a club night and a live show in one.",
+    intro:
+      "Sergjio plays jazz house, house and disco on vinyl and plays live over it on soprano cornet and electric saz (bağlama). Every set becomes a live show that is still made for the dancefloor.",
     origin:
-      "Sergjio is a versatile musician, microtonal multi-instrumentalist and DJ from Switzerland with Colombian roots. His musical journey began in early childhood on the cornet and led him to the elite formation of the Swiss Army Brass Band, where he performed at the highest level as a soprano cornetist.",
-    band: "Today, Sergjio is a core member of the Zurich cumbia band Los Malditos Basureros, where he contributes to the energy of tropical live music with his instruments and his vibe.",
-    electronic:
-      "He found his musical home in electronic music early on. Be it downtempo, groovy, soulful house music, mystic oriental house or driving techno and much more. His heart beats in all BPM ranges.",
-    fusion:
-      "Performing under his alias Sergjio, his trademark is the unique fusion of DJ sets and live instruments. He seamlessly integrates his virtuosic cornet playing into his sets, creating a distinctive soundscape that balances club energy with musical depth. At the same time, he incorporates the saz (bağlama), a microtonal string instrument, into his performances, adding oriental tonal colors and improvisational elements to his sound.",
-    style:
-      "His style is further shaped by influences from a wide range of genres and cultures, resulting in a modern, boundary-pushing sound that elevates both club and live music to a new level.",
-    vinyl:
-      "Besides digital DJing, he loves to play vinyl records and fuse them with live instruments.",
-    closing:
-      "Sergjio stands for authentic live performance, musical diversity and the fusion of electronic club culture with real instrumental artistry — an artist redefining dance music.",
+      "He started on the cornet as a child. That path led him to the Swiss Army Brass Band, the Swiss Army's elite ensemble, where he played soprano cornet.",
+    band: "Today he is a core member of the Zurich cumbia band «Los Malditos Basureros», adding brass power to tropical live music.",
+    club:
+      "In the club he brings both worlds together. Two Technics turntables carry the groove while he improvises warm cornet lines on top. The saz, a microtonal string instrument, adds oriental colours to the house groove.",
+    sets:
+      "Sergjio plays DJ-only sets or DJ sets with live instruments. Depending on the night, his range goes from downtempo through jungle and cumbia to techno. Besides vinyl, he also plays digital when the venue requires it. His home sessions on Instagram (@s.e.r.g.j.i.o) show what it sounds like.",
   },
 } as const;
 
@@ -241,7 +238,7 @@ export const DICT: Record<Locale, Dict> = {
       title: "DJ Sergjio",
       sub: "Mein DJ-Set",
       intro:
-        "Energiegeladene DJ-Sets, die das Publikum vom ersten Drop bis zum letzten Beat bewegen. Elektronischer Sound trifft kulturelle Einflüsse — House, Jungle, Cumbia und Club-Edits.",
+        "Energiegeladene DJ-Sets, die das Publikum vom ersten Drop bis zum letzten Beat bewegen. Elektronischer Sound trifft kulturelle Einflüsse: Jazz House, House, Disco, Downtempo, Techno, Jungle, Cumbia und Club-Edits.",
       features: [
         { h: "Energiegeladene Sets", p: "Wirkungsvolle Übergänge und dynamische Drops." },
         { h: "Jungle & House", p: "Tief, liquid und hochenergetisch." },
@@ -287,8 +284,8 @@ export const DICT: Record<Locale, Dict> = {
     epk: {
       label: "Electronic Press Kit",
       title: "EPK",
-      tagline: "Live Multiinstrumentalist & DJ (COL/CH)",
-      intro: BIO.de.origin,
+      tagline: "Vinyl-DJ & Live-Multiinstrumentalist (CH/COL)",
+      intro: BIO.de.short,
       open: "EPK öffnen",
       bioTitle: "Bio",
       videosTitle: "Videos",
@@ -306,13 +303,13 @@ export const DICT: Record<Locale, Dict> = {
           title: "Live-EPK",
           sub: "Cornet · Saz (Bağlama)",
           teaser: "Live-Auftritte mit Cornet und Saz (Bağlama).",
-          bio: [BIO.de.origin, BIO.de.band, BIO.de.fusion, BIO.de.style, BIO.de.closing],
+          bio: [BIO.de.intro, BIO.de.origin, BIO.de.band, BIO.de.club, BIO.de.sets],
         },
         dj: {
           title: "DJ-EPK",
           sub: "DJ-Sets · Digital & Vinyl",
           teaser: "DJ-Sets mit Live-Instrumenten — digital oder auf Vinyl.",
-          bio: [BIO.de.origin, BIO.de.electronic, BIO.de.fusion, BIO.de.style, BIO.de.vinyl, BIO.de.closing],
+          bio: [BIO.de.intro, BIO.de.origin, BIO.de.band, BIO.de.club, BIO.de.sets],
         },
       },
     },
@@ -402,7 +399,7 @@ export const DICT: Record<Locale, Dict> = {
       title: "DJ Sergjio",
       sub: "My DJ Set",
       intro:
-        "High-energy DJ sets that move the crowd from the first drop to the last beat. Blending electronic sound with cultural influence — House, Jungle, Cumbia and club edits.",
+        "High-energy DJ sets that move the crowd from the first drop to the last beat. Blending electronic sound with cultural influence: jazz house, house, disco, downtempo, techno, jungle, cumbia and club edits.",
       features: [
         { h: "Energy Driven Sets", p: "High-impact transitions and dynamic drops." },
         { h: "Jungle & House", p: "Deep, liquid and high-energy rhythms." },
@@ -448,8 +445,8 @@ export const DICT: Record<Locale, Dict> = {
     epk: {
       label: "Electronic Press Kit",
       title: "EPK",
-      tagline: "Live Multi-Instrumentalist & DJ (COL/CH)",
-      intro: BIO.en.origin,
+      tagline: "Vinyl DJ & Live Multi-instrumentalist (CH/COL)",
+      intro: BIO.en.short,
       open: "Open EPK",
       bioTitle: "Bio",
       videosTitle: "Videos",
@@ -467,13 +464,13 @@ export const DICT: Record<Locale, Dict> = {
           title: "Live EPK",
           sub: "Cornet · Saz (Bağlama)",
           teaser: "Live performances with cornet and saz (bağlama).",
-          bio: [BIO.en.origin, BIO.en.band, BIO.en.fusion, BIO.en.style, BIO.en.closing],
+          bio: [BIO.en.intro, BIO.en.origin, BIO.en.band, BIO.en.club, BIO.en.sets],
         },
         dj: {
           title: "DJ EPK",
           sub: "DJ Sets · Digital & Vinyl",
           teaser: "DJ sets with live instruments — digital or on vinyl.",
-          bio: [BIO.en.origin, BIO.en.electronic, BIO.en.fusion, BIO.en.style, BIO.en.vinyl, BIO.en.closing],
+          bio: [BIO.en.intro, BIO.en.origin, BIO.en.band, BIO.en.club, BIO.en.sets],
         },
       },
     },

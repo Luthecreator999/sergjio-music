@@ -70,14 +70,14 @@ public/
   images/                  # Fotos + Logo
   videos/                  # Selbst gehostete Videos
 docs/
-  epk-sergjio-text-de-en.pdf  # Offizieller EPK-Text (Quelle der Bio)
+  epk-sergjio-bio-2026-11-23.pdf  # Offizieller EPK-Text (Quelle der Bio, Stand 23.11.2026)
 BRANDING.md                # Markenregeln (Farben, Typo, Komponenten)
 ```
 
 ## Inhalt
 
 - **Events**: gepflegt in [src/lib/events.ts](src/lib/events.ts). Vergangene Termine landen automatisch unter "Past Shows", alles ab heute unter "Upcoming" (die Seiten werden stündlich neu generiert, ein gespielter Termin wandert also kurz nach Mitternacht nach unten). `kinds` legt fest, ob ein Termin als Referenz im Live-EPK, im DJ-EPK oder in beiden erscheint.
-- **EPK**: `/epk` führt zu Live-EPK und DJ-EPK. Die Bio stammt aus [docs/epk-sergjio-text-de-en.pdf](docs/epk-sergjio-text-de-en.pdf) und liegt in [src/lib/i18n.ts](src/lib/i18n.ts) (`BIO`). Welche Fotos und Videos ein EPK zeigt, steht in [src/lib/epk.ts](src/lib/epk.ts).
+- **EPK**: `/epk` führt zu Live-EPK und DJ-EPK. Die Bio stammt aus [docs/epk-sergjio-bio-2026-11-23.pdf](docs/epk-sergjio-bio-2026-11-23.pdf) (neue Fassung, ältere: docs/epk-sergjio-text-de-en.pdf) und liegt in [src/lib/i18n.ts](src/lib/i18n.ts) (`BIO`). Welche Fotos und Videos ein EPK zeigt, steht in [src/lib/epk.ts](src/lib/epk.ts).
 - **Fotos**: Jedes Galerie- und Pressefoto ist einmal in [src/lib/photos.ts](src/lib/photos.ts) eingetragen, mit Titel und alt-Text auf Deutsch und Englisch. Neues Foto: Web-JPEG (ca. 1200 px breit, sRGB, sprechender Dateiname) nach `public/images/`, optional die volle Auflösung nach `public/press/` für den Presse-Download, Eintrag in `photos.ts`, dann in `dj/page.tsx` oder `epk.ts` verwenden.
 - **Videos**: Datei nach `public/videos/` legen und in [src/lib/media.ts](src/lib/media.ts) registrieren (Masse mit `ffprobe` oder `mdls` auslesen).
 - **WhatsApp-Links**: jeder Event-Knopf öffnet WhatsApp mit voreingestelltem Text:

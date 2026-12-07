@@ -28,31 +28,49 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
 
   return (
     <>
-      {/* HERO — full-bleed portrait on mobile, landscape on desktop */}
-      <section className="container-site pt-24 sm:pt-28">
-        <div className="relative tile-quiet aspect-[4/5] sm:aspect-[16/10] lg:aspect-[16/7] flex items-end overflow-hidden">
+      {/* HERO — near full-screen stage: silent loop from the Vinyl Session (poster image for
+          reduced motion), name, one line, two clear actions. */}
+      <section className="container-site pt-2 sm:pt-4">
+        <div className="relative tile-quiet flex items-end overflow-hidden h-[78svh] min-h-[520px] lg:h-[calc(100svh-7rem)] lg:min-h-[600px] lg:max-h-[860px]">
           <Image
-            src={PHOTOS.cornetStage.src}
+            src="/images/sergjio-home-loop-poster.jpg"
             alt={PHOTOS.cornetStage.alt[locale]}
             fill
             priority
             sizes="(min-width: 1280px) 1184px, 100vw"
-            className="object-cover object-[center_30%]"
+            className="object-cover object-[center_35%]"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/40 to-transparent sm:bg-gradient-to-b sm:from-ink/40 sm:via-ink/30 sm:to-ink/90" />
+          <video
+            src="/videos/sergjio-home-loop.mp4"
+            poster="/images/sergjio-home-loop-poster.jpg"
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="metadata"
+            aria-hidden="true"
+            className="absolute inset-0 h-full w-full object-cover object-[center_35%] motion-reduce:hidden"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/45 to-ink/10" />
+          <div className="absolute inset-0 hidden lg:block bg-gradient-to-r from-ink/70 via-ink/20 to-transparent" />
 
           <div className="relative p-6 sm:p-10 lg:p-14 w-full">
-            <p className="uppercase-brand text-xs sm:text-sm text-cream/80 mb-3">{tr.home.location}</p>
-            <h1 className="uppercase-brand text-display-xl text-white">{tr.home.title}</h1>
-            <p className="uppercase-brand text-display-md text-cream/90 mt-4 max-w-3xl">{tr.home.tagline}</p>
+            <p className="uppercase-brand text-xs sm:text-sm text-cream/80 mb-4">{tr.home.location}</p>
+            <h1 className="uppercase-brand text-[clamp(3.25rem,11vw,8.5rem)] leading-[0.95] text-white drop-shadow-lg">
+              {tr.home.title}
+            </h1>
+            <p className="uppercase-brand text-display-md text-cream/90 mt-5 max-w-2xl">{tr.home.tagline}</p>
 
             <div className="mt-8 flex flex-wrap gap-3">
-              <a href={SITE.streaming.soundcloud.url} target="_blank" rel="noopener noreferrer" className="btn-solid">
-                Soundcloud
+              <Link href={localizedHref(locale, "/booking")} className="btn-solid">
+                {tr.nav.booking}
+              </Link>
+              <a href={SITE.streaming.soundcloud.url} target="_blank" rel="noopener noreferrer" className="btn">
+                {tr.common.listen} ↗
               </a>
-              <a href={SITE.streaming.youtube.url} target="_blank" rel="noopener noreferrer" className="btn">
-                YouTube
-              </a>
+              <Link href={localizedHref(locale, "/dj")} className="btn">
+                {tr.nav.dj}
+              </Link>
             </div>
           </div>
         </div>

@@ -32,7 +32,7 @@ export default async function BookingPage({ params }: { params: Promise<{ locale
         size="wide"
       />
 
-      <section className="container-site py-16">
+      <section className="container-site pb-16">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-5">
           <div className="flex flex-col gap-4 sm:gap-5">
             <div className="tile-quiet relative aspect-[3/4]">

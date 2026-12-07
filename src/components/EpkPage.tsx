@@ -40,7 +40,7 @@ export default function EpkPage({ locale, kind }: { locale: Locale; kind: EventK
       />
 
       {/* Switch between the two kits */}
-      <nav aria-label={tr.epk.label} className="container-site pt-6 flex flex-wrap gap-3">
+      <nav aria-label={tr.epk.label} className="container-site flex flex-wrap gap-3">
         {EPK_KINDS.map((k) => (
           <Link
             key={k}
@@ -53,8 +53,8 @@ export default function EpkPage({ locale, kind }: { locale: Locale; kind: EventK
         ))}
       </nav>
 
-      {/* Bio — equal split */}
-      <section className="container-site py-16">
+      {/* Bio — equal split, one grid gap below the kit switch */}
+      <section className="container-site pt-4 sm:pt-5 pb-16">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-5">
           <div className="tile-quiet relative aspect-[4/5] lg:aspect-auto">
             <Image

@@ -19,6 +19,9 @@ type Props = {
 
 /**
  * Full-bleed page hero: portrait on mobile, cinematic landscape on desktop.
+ * The sticky header already takes its own height, so the hero only needs a small
+ * top inset; its bottom inset equals the grid gap, so the first tile section after
+ * it (which therefore has no top padding) sits one gap below, like any other card.
  * Shared across the About / DJ / Tour / Releases / Booking pages so the crop,
  * gradient and type scale stay consistent.
  */
@@ -37,7 +40,7 @@ export default function PageHero({
       : "aspect-[4/5] sm:aspect-[16/9] lg:aspect-[16/6]";
 
   return (
-    <section className="container-site pt-24 sm:pt-28">
+    <section className="container-site pt-2 sm:pt-4 pb-4 sm:pb-5">
       <div className={`relative tile-quiet ${aspect} flex items-end overflow-hidden`}>
         <Image
           src={image}

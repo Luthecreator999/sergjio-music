@@ -60,7 +60,7 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
       />
 
       {/* Story bento — equal split */}
-      <section className="container-site py-16">
+      <section className="container-site pb-16">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-5">
           <div className="tile-quiet relative aspect-[3/4]">
             <Image

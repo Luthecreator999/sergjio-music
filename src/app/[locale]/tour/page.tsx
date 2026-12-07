@@ -44,7 +44,7 @@ export default async function TourPage({ params }: { params: Promise<{ locale: s
       />
 
       {/* Stats bento */}
-      <section className="container-site py-12">
+      <section className="container-site pb-12">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-5">
           {stats.map((s) => (
             <div key={s.l} className="tile p-6 sm:p-8 text-center">

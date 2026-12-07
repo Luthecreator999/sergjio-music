@@ -29,8 +29,8 @@ export default async function EpkIndexPage({ params }: { params: Promise<{ local
         size="tall"
       />
 
-      {/* Intro */}
-      <section className="container-site py-16">
+      {/* Intro — one grid gap above the two kit cards it introduces */}
+      <section className="container-site pb-4 sm:pb-5">
         <div className="tile p-8 sm:p-12">
           <p className="text-base sm:text-lg text-cream/85 normal-case font-normal leading-relaxed max-w-3xl">
             {tr.epk.intro}

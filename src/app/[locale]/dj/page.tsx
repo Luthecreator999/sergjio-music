@@ -63,7 +63,7 @@ export default async function DJPage({ params }: { params: Promise<{ locale: str
       />
 
       {/* Intro */}
-      <section className="container-site py-16">
+      <section className="container-site pb-16">
         <div className="tile p-8 sm:p-12">
           <p className="text-base sm:text-lg text-cream/85 normal-case font-normal leading-relaxed max-w-3xl">
             {tr.dj.intro}

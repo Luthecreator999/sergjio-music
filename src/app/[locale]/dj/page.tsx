@@ -110,6 +110,8 @@ export default async function DJPage({ params }: { params: Promise<{ locale: str
       {/* Live video tile — native aspect ratio (no cropping) */}
       <section className="container-site py-16">
         <h2 className="uppercase-brand text-display-lg text-white mb-8">{tr.dj.galleryTitle}</h2>
+        <SiteVideo {...VIDEOS.vinylSession} />
+        <p className="uppercase-brand text-xs text-cream/60 mt-3 mb-10">{tr.dj.sessionCaption}</p>
         <SiteVideo {...VIDEOS.djPortfolio} />
       </section>
 

@@ -25,4 +25,12 @@ export const VIDEOS = {
     poster: "/images/sergjio-thumbnail.jpg",
     label: "DJ Portfolio Reel",
   },
+  // Highlights from the Vinyl Session on 21.11.2026 (1:35, cut from the full multicam set).
+  vinylSession: {
+    src: "/videos/sergjio-vinyl-session.mp4",
+    width: 1280,
+    height: 720, // Landscape 16:9
+    poster: "/images/sergjio-vinyl-session-poster.jpg",
+    label: "Vinyl Session 21.11.2026",
+  },
 } as const satisfies Record<string, VideoAsset>;

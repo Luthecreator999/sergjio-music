@@ -79,7 +79,7 @@ export const EPK: Record<EventKind, EpkProfile> = {
       PHOTOS.djController,
       PHOTOS.sessionCornetCrowd,
     ],
-    videos: [VIDEOS.djPortfolio],
+    videos: [VIDEOS.vinylSession, VIDEOS.djPortfolio],
     youtube: [],
   },
 };

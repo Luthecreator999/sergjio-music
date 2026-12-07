@@ -71,6 +71,7 @@ type Dict = {
     intro: string;
     features: { h: string; p: string }[];
     galleryTitle: string;
+    sessionCaption: string;
     liveFeed: string;
     latestTitle: string;
     openSoundcloud: string;
@@ -247,6 +248,7 @@ export const DICT: Record<Locale, Dict> = {
         { h: "Schweiz-basiert", p: "Verfügbar für internationale Bookings." },
       ],
       galleryTitle: "Live",
+      sessionCaption: "Vinyl Session · 21.11.2026",
       liveFeed: "Soundcloud · Live Feed",
       latestTitle: "Aktuelle Sets, Mixes & Releases",
       openSoundcloud: "Auf Soundcloud öffnen ↗",
@@ -408,6 +410,7 @@ export const DICT: Record<Locale, Dict> = {
         { h: "Switzerland Based", p: "Available for international bookings." },
       ],
       galleryTitle: "Live",
+      sessionCaption: "Vinyl Session · 21.11.2026",
       liveFeed: "Soundcloud · Live Feed",
       latestTitle: "Latest Sets, Mixes & Releases",
       openSoundcloud: "Open on Soundcloud ↗",

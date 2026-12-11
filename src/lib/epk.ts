@@ -36,6 +36,9 @@ export const EPK: Record<EventKind, EpkProfile> = {
     hero: { photo: PHOTOS.sazDjSetWide, position: "center 20%" },
     portrait: { photo: PHOTOS.cornetStage, position: "62% 30%" },
     photos: [
+      PHOTOS.unknownSazPortrait,
+      PHOTOS.unknownSazCrowd,
+      PHOTOS.unknownSazTurntable,
       PHOTOS.cornetDjSet,
       PHOTOS.sazDjSet,
       PHOTOS.cornetDjSetSide,
@@ -60,6 +63,9 @@ export const EPK: Record<EventKind, EpkProfile> = {
     hero: { photo: PHOTOS.sessionCrowdMixing, position: "center 30%" },
     portrait: { photo: PHOTOS.djProfile, position: "55% 20%" },
     photos: [
+      PHOTOS.unknownMixer,
+      PHOTOS.unknownPinkRecord,
+      PHOTOS.unknownHeadphones,
       PHOTOS.sessionRecord,
       PHOTOS.sessionCrowdLaughing,
       PHOTOS.sessionPinkRecord,

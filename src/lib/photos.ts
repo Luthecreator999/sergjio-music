@@ -25,6 +25,63 @@ export type Photo = {
 };
 
 export const PHOTOS = {
+  // Project Unknown 404 (Luc Belaire event), 7 Dec 2026. Photos: rgbphoto.ch.
+  // The photographer's gallery only offers 1000 px files, so there is no press version.
+  unknownHeadphones: {
+    src: "/images/sergjio-project-unknown-404-headphones.jpg",
+    title: { de: "Project Unknown 404: Kopfhörer", en: "Project Unknown 404: headphones" },
+    alt: {
+      de: "Sergjio greift an seinen Kopfhörer und schaut auf den Mixer, hinter ihm ein blau leuchtender Bildschirm",
+      en: "Sergjio touching his headphones and looking down at the mixer, a glowing blue screen behind him",
+    },
+    position: "center 20%",
+  },
+  unknownPinkRecord: {
+    src: "/images/sergjio-project-unknown-404-pink-record.jpg",
+    title: { de: "Project Unknown 404: pinke Platte", en: "Project Unknown 404: pink record" },
+    alt: {
+      de: "Sergjio mit Kopfhörern, eine Hand auf der pinken Schallplatte, die andere am Mixer",
+      en: "Sergjio with headphones, one hand on a pink vinyl record and the other on the mixer",
+    },
+    position: "center 35%",
+  },
+  unknownMixer: {
+    src: "/images/sergjio-project-unknown-404-mixer.jpg",
+    title: { de: "Project Unknown 404: am Mixer", en: "Project Unknown 404: at the mixer" },
+    alt: {
+      de: "Sergjio mit Kopfhörern, beide Hände an den Reglern des Mixers, von vorne",
+      en: "Sergjio with headphones, both hands on the mixer knobs, front view",
+    },
+    position: "center 30%",
+  },
+  unknownSazCrowd: {
+    src: "/images/sergjio-project-unknown-404-saz-crowd.jpg",
+    title: { de: "Project Unknown 404: Saz vor Publikum", en: "Project Unknown 404: saz for the crowd" },
+    alt: {
+      de: "Sergjio spielt die Elektro-Saz neben dem Plattenspieler, im Hintergrund Gäste im roten Licht",
+      en: "Sergjio playing the electro saz next to the turntable, guests in red light behind him",
+    },
+    position: "25% center",
+  },
+  unknownSazPortrait: {
+    src: "/images/sergjio-project-unknown-404-saz-portrait.jpg",
+    title: { de: "Project Unknown 404: mit der Saz", en: "Project Unknown 404: with the saz" },
+    alt: {
+      de: "Sergjio mit Kopfhörern und Elektro-Saz schaut in die Kamera, vorne eine pinke Schallplatte",
+      en: "Sergjio with headphones and the electro saz looking into the camera, a pink record in front",
+    },
+    position: "center 25%",
+  },
+  unknownSazTurntable: {
+    src: "/images/sergjio-project-unknown-404-saz-turntable.jpg",
+    title: { de: "Project Unknown 404: Saz am Pult", en: "Project Unknown 404: saz at the decks" },
+    alt: {
+      de: "Sergjio spielt die Elektro-Saz direkt über dem Plattenspieler mit der pinken Platte",
+      en: "Sergjio playing the electro saz right above the turntable with the pink record",
+    },
+    position: "center 40%",
+  },
+
   // Vinyl session with audience, 21 Nov 2026; landscape 16:9, full resolution available.
   sessionSaz: {
     src: "/images/sergjio-vinyl-session-saz.jpg",

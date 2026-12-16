@@ -25,8 +25,9 @@ export type Photo = {
 };
 
 export const PHOTOS = {
-  // Project Unknown 404 (Luc Belaire event), 7 Dec 2026. Photos: rgbphoto.ch.
-  // The photographer's gallery only offers 1000 px files, so there is no press version.
+  // Project Unknown 404 (Luc Belaire event), 7 Dec 2026. Photos: rgbphoto.ch, except
+  // unknownCornetSide (other photographer, watermark in the picture). Entries without
+  // `press` only exist at 1000 px; the others come from Sergjio's high-res selection.
   unknownHeadphones: {
     src: "/images/sergjio-project-unknown-404-headphones.jpg",
     title: { de: "Project Unknown 404: Kopfhörer", en: "Project Unknown 404: headphones" },
@@ -65,21 +66,82 @@ export const PHOTOS = {
   },
   unknownSazPortrait: {
     src: "/images/sergjio-project-unknown-404-saz-portrait.jpg",
+    press: "/press/sergjio-project-unknown-404-saz-portrait.jpg",
     title: { de: "Project Unknown 404: mit der Saz", en: "Project Unknown 404: with the saz" },
     alt: {
       de: "Sergjio mit Kopfhörern und Elektro-Saz schaut in die Kamera, vorne eine pinke Schallplatte",
       en: "Sergjio with headphones and the electro saz looking into the camera, a pink record in front",
     },
-    position: "center 25%",
+    position: "center 10%",
   },
   unknownSazTurntable: {
     src: "/images/sergjio-project-unknown-404-saz-turntable.jpg",
+    press: "/press/sergjio-project-unknown-404-saz-turntable.jpg",
     title: { de: "Project Unknown 404: Saz am Pult", en: "Project Unknown 404: saz at the decks" },
     alt: {
       de: "Sergjio spielt die Elektro-Saz direkt über dem Plattenspieler mit der pinken Platte",
       en: "Sergjio playing the electro saz right above the turntable with the pink record",
     },
+    position: "center 24%",
+  },
+  unknownCornetFront: {
+    src: "/images/sergjio-project-unknown-404-cornet-front.jpg",
+    press: "/press/sergjio-project-unknown-404-cornet-front.jpg",
+    title: { de: "Project Unknown 404: Kornett von vorne", en: "Project Unknown 404: cornet, front view" },
+    alt: {
+      de: "Sergjio mit Kopfhörern spielt Kornett direkt in die Kamera, hinter ihm ein heller Bildschirm mit Blumen",
+      en: "Sergjio with headphones playing the cornet straight into the camera, a bright screen with flowers behind him",
+    },
+    position: "center 14%",
+  },
+  unknownCornetPink: {
+    src: "/images/sergjio-project-unknown-404-cornet-pink.jpg",
+    press: "/press/sergjio-project-unknown-404-cornet-pink.jpg",
+    title: { de: "Project Unknown 404: Kornett live", en: "Project Unknown 404: cornet live" },
+    alt: {
+      de: "Sergjio mit Kopfhörern spielt mit geschlossenen Augen Kornett vor einem pink leuchtenden Bildschirm",
+      en: "Sergjio with headphones playing the cornet with his eyes closed in front of a glowing pink screen",
+    },
     position: "center 40%",
+  },
+  unknownCornetSide: {
+    src: "/images/sergjio-project-unknown-404-cornet-side.jpg",
+    title: { de: "Project Unknown 404: Kornett von der Seite", en: "Project Unknown 404: cornet from the side" },
+    alt: {
+      de: "Sergjio mit Kopfhörern spielt Kornett, von der Seite gesehen, hinter ihm blaues Licht und eine Backsteinwand",
+      en: "Sergjio with headphones playing the cornet, seen from the side, blue light and a brick wall behind him",
+    },
+    position: "center 35%",
+  },
+  unknownSazGuests: {
+    src: "/images/sergjio-project-unknown-404-saz-guests.jpg",
+    press: "/press/sergjio-project-unknown-404-saz-guests.jpg",
+    title: { de: "Project Unknown 404: Saz am Plattenspieler", en: "Project Unknown 404: saz by the turntable" },
+    alt: {
+      de: "Sergjio mit Kopfhörern spielt konzentriert die Elektro-Saz, neben ihm die pinke Platte, hinten Gäste im roten Licht",
+      en: "Sergjio with headphones focused on playing the electro saz, the pink record beside him and guests in red light behind",
+    },
+    position: "30% center",
+  },
+  unknownNeedle: {
+    src: "/images/sergjio-project-unknown-404-needle.jpg",
+    press: "/press/sergjio-project-unknown-404-needle.jpg",
+    title: { de: "Project Unknown 404: Nadel auf die Platte", en: "Project Unknown 404: dropping the needle" },
+    alt: {
+      de: "Sergjio mit Kopfhörern setzt die Nadel auf die pinke Schallplatte, von der Seite vor einer Backsteinwand",
+      en: "Sergjio with headphones putting the needle on the pink record, seen from the side in front of a brick wall",
+    },
+    position: "60% center",
+  },
+  unknownDecksSide: {
+    src: "/images/sergjio-project-unknown-404-decks-side.jpg",
+    press: "/press/sergjio-project-unknown-404-decks-side.jpg",
+    title: { de: "Project Unknown 404: am Pult", en: "Project Unknown 404: at the decks" },
+    alt: {
+      de: "Sergjio mit Kopfhörern im Profil, eine Hand am Mixer, dahinter dreht die pinke Schallplatte",
+      en: "Sergjio with headphones in profile, one hand on the mixer, the pink record spinning behind it",
+    },
+    position: "70% center",
   },
 
   // Vinyl session with audience, 21 Nov 2026; landscape 16:9, full resolution available.

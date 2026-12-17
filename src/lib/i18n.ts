@@ -124,6 +124,8 @@ type Dict = {
     listenOn: string;
     followOn: string;
     description: string;
+    /** Label before the photographer credits. */
+    photosBy: string;
   };
   whatsapp: {
     eventInquiry: (title: string, date: string, venue: string) => string;
@@ -318,6 +320,7 @@ export const DICT: Record<Locale, Dict> = {
     footer: {
       listenOn: "Hören auf",
       followOn: "Folgen auf",
+      photosBy: "Fotos",
       description: "Live-Mikrotonal-Instrumente in elektronischer Musik. Schweiz-basiert, weltweit verfügbar.",
     },
     whatsapp: {
@@ -480,6 +483,7 @@ export const DICT: Record<Locale, Dict> = {
     footer: {
       listenOn: "Listen on",
       followOn: "Follow on",
+      photosBy: "Photos",
       description: "Live microtonal instruments inside electronic music. Switzerland-based, available worldwide.",
     },
     whatsapp: {

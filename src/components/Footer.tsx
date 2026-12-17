@@ -3,6 +3,15 @@ import { SITE, socialEntries } from "@/lib/site";
 import SocialIcon from "@/components/SocialIcon";
 import { NAV_KEYS, t, type Locale, localizedHref } from "@/lib/i18n";
 
+// Photographers of the photos on the site (from the files' metadata; the vinyl
+// session photos are by SBIC). Shown once in the footer, not under each photo.
+const PHOTO_CREDITS = [
+  "sbic.ch",
+  "rgbphoto.ch / Stefan Baumgartner",
+  "Kurt Oswald / Art of Moment Photography",
+  "Miron Fini / Mirrors",
+];
+
 export default function Footer({ locale }: { locale: Locale }) {
   const tr = t(locale);
 
@@ -83,6 +92,9 @@ export default function Footer({ locale }: { locale: Locale }) {
             </a>
           </p>
         </div>
+        <p className="container-site pb-8 text-[11px] text-cream/50 normal-case font-normal">
+          {tr.footer.photosBy}: {PHOTO_CREDITS.join(" · ")}
+        </p>
       </div>
     </footer>
   );
